@@ -17,7 +17,7 @@
     "compat_tool": "proton_experimental"
   },
   "notes": [
-    "EloWineTool resolves the local Steam config only when this known config is applied.",
+    "Importing is inert; EloWineTool resolves the local Steam config for info and apply.",
     "No local paths, account IDs, credentials or secrets are stored in this file."
   ]
 }

@@ -8,7 +8,8 @@
   "match": {
     "names": [
       "EA App",
-      "Need for Speed™ Unbound"
+      "Need for Speed™ Unbound",
+      "Need for Speed Unbound"
     ],
     "slugs": [
       "ea-app"
@@ -21,7 +22,7 @@
     "wine_version": "GE-Proton11-14-x86_64"
   },
   "notes": [
-    "EloWineTool resolves local launcher config files only when this known config is applied.",
+    "Importing is inert; EloWineTool resolves local launcher configs for info and apply.",
     "No local paths, launcher database IDs, credentials or secrets are stored in this file."
   ]
 }
