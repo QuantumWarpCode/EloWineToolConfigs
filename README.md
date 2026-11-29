@@ -1,1 +1,25 @@
 # EloWineToolConfigs
+
+Path-free, shareable configuration records for EloWineTool. Nothing in this repository stores personal paths, launcher database IDs, credentials, secrets or real library data. EloWineTool resolves those locally when a config is applied.
+
+## Known launcher configs
+
+`known-configs/*.json` uses the `elowinetool-known-config` v1 format. Each record describes:
+
+- `launcher`: which local launcher adapter to use. Only `lutris` is implemented today.
+- `match`: generic `names`, `slugs` and `runners` lists. Every supplied group must match; entries inside a group are alternatives.
+- `settings`: portable settings for that launcher. Lutris supports `wine_version`, `dxvk`, `vkd3d`, `fsync`, `esync` and `env`.
+
+Importing is inert and stores only the record in EloWineTool's local state. Applying resolves local config files, previews the diff, backs up each file and requires confirmation.
+
+```sh
+ewt known-configs import known-configs/lutris-ea-app-stable-proton.json --dry-run
+ewt known-configs import known-configs/lutris-ea-app-stable-proton.json --yes
+ewt known-configs info lutris-ea-app-stable-proton
+ewt known-configs apply lutris-ea-app-stable-proton --dry-run
+ewt known-configs apply lutris-ea-app-stable-proton --yes
+```
+
+### Included records
+
+- `lutris-ea-app-stable-proton`: pins the shared EA App and Need for Speed Unbound Lutris entries to `GE-Proton11-14-x86_64` after the EA background service regression in GE-Proton11-15.

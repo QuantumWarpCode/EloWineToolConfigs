@@ -1,0 +1,27 @@
+{
+  "format": "elowinetool-known-config",
+  "version": 1,
+  "id": "lutris-ea-app-stable-proton",
+  "name": "EA App stable Proton",
+  "description": "Pins the shared EA App and Need for Speed Unbound Lutris entries to GE-Proton11-14-x86_64. GE-Proton11-15 made the EA background service crash and stall at the connecting screen.",
+  "launcher": "lutris",
+  "match": {
+    "names": [
+      "EA App",
+      "Need for Speed™ Unbound"
+    ],
+    "slugs": [
+      "ea-app"
+    ],
+    "runners": [
+      "wine"
+    ]
+  },
+  "settings": {
+    "wine_version": "GE-Proton11-14-x86_64"
+  },
+  "notes": [
+    "EloWineTool resolves local launcher config files only when this known config is applied.",
+    "No local paths, launcher database IDs, credentials or secrets are stored in this file."
+  ]
+}
