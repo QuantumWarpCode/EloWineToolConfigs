@@ -2,17 +2,23 @@
   "format": "elowinetool-known-config",
   "version": 1,
   "id": "lutris-ea-app-stable-proton",
-  "name": "EA App stable Proton",
-  "description": "Pins the shared EA App and Need for Speed Unbound Lutris entries to GE-Proton11-14-x86_64. GE-Proton11-15 made the EA background service crash and stall at the connecting screen.",
+  "name": "EA App / Need for Speed stable Proton",
+  "description": "Pins the shared EA App and Need for Speed Unbound, Hot Pursuit Remastered and Most Wanted Lutris entries to GE-Proton11-14-x86_64. GE-Proton11-15 made the EA background service crash and stall at the connecting screen.",
   "launcher": "lutris",
   "match": {
     "names": [
       "EA App",
       "Need for Speed™ Unbound",
-      "Need for Speed Unbound"
+      "Need for Speed Unbound",
+      "Need for Speed™ Hot Pursuit Remastered",
+      "Need for Speed Hot Pursuit Remastered",
+      "Need for Speed™ Most Wanted",
+      "Need for Speed Most Wanted"
     ],
     "slugs": [
-      "ea-app"
+      "ea-app",
+      "need-for-speed-hot-pursuit-remastered",
+      "need-for-speed-most-wanted"
     ],
     "runners": [
       "wine"

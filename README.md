@@ -28,5 +28,5 @@ ewt known-configs apply steam-civ-vi-proton-experimental --yes
 
 ### Included records
 
-- `lutris-ea-app-stable-proton`: pins the shared EA App and Need for Speed Unbound Lutris entries to `GE-Proton11-14-x86_64` after the EA background service regression in GE-Proton11-15. Both the trademarked and plain game names are accepted.
+- `lutris-ea-app-stable-proton`: pins the shared EA App, Need for Speed Unbound, Need for Speed Hot Pursuit Remastered and Need for Speed Most Wanted Lutris entries to `GE-Proton11-14-x86_64` after the EA background service regression in GE-Proton11-15. Both trademarked and plain game names are accepted, along with each game's path-free Lutris slug.
 - `steam-civ-vi-proton-experimental`: forces Steam to run app 289070 with `proton_experimental` instead of the outdated native Linux binary.
