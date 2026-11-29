@@ -10,7 +10,7 @@ Path-free, shareable configuration records for EloWineTool. Nothing in this repo
 - `match`: generic match lists. Every supplied group must match; entries inside a group are alternatives. Names are compared exactly, ignoring case only. Lutris supports `names`, `slugs` and `runners`; Steam supports `names` and `appids`.
 - `settings`: portable settings for that launcher. Lutris supports `wine_version`, `dxvk`, `vkd3d`, `fsync`, `esync` and `env`; Steam supports `compat_tool`. Lutris `env` keys are merged into the target runner-options section, preserving unrelated variables.
 
-Importing is inert and stores only the record in EloWineTool's local state. Both `info` and `apply` resolve local configs; applying previews the diff, backs up each file and requires confirmation. Known configs are currently CLI-only.
+Importing is inert and stores only the record in EloWineTool's local state. Both `info` and `apply` resolve local configs; applying previews the diff, backs up each file and requires confirmation. The same workflow is available in the CLI (`ewt known-configs ...`) and the GUI (**Config → Known configs**).
 
 ```sh
 ewt known-configs import known-configs/lutris-ea-app-stable-proton.json --dry-run
