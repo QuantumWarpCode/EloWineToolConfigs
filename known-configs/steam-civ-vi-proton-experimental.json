@@ -1,0 +1,23 @@
+{
+  "format": "elowinetool-known-config",
+  "version": 1,
+  "id": "steam-civ-vi-proton-experimental",
+  "name": "Sid Meier's Civilization VI on Proton Experimental",
+  "description": "Forces Steam's Proton Experimental compatibility tool for app 289070 so the outdated and broken native Linux binary is not used.",
+  "launcher": "steam",
+  "match": {
+    "appids": [
+      "289070"
+    ],
+    "names": [
+      "Sid Meier's Civilization VI"
+    ]
+  },
+  "settings": {
+    "compat_tool": "proton_experimental"
+  },
+  "notes": [
+    "EloWineTool resolves the local Steam config only when this known config is applied.",
+    "No local paths, account IDs, credentials or secrets are stored in this file."
+  ]
+}
